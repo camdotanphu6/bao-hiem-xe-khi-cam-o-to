@@ -11,7 +11,7 @@
 # Tuy nhiên, một số điều khoản trong hợp đồng bảo hiểm có thể yêu cầu chủ xe thông báo cho công ty bảo hiểm nếu phương tiện được dùng làm tài sản thế chấp. Nếu không khai báo, khi xảy ra sự cố, công ty bảo hiểm có quyền từ chối bồi thường.
 
 # 
-
+Xem thêm: https://camdotanphu.com/bao-hiem-xe-khi-cam-o-to/
 # Vì Sao Nên Duy Trì Bảo Hiểm Khi Cầm Ô Tô?
 
 # Bảo hiểm đóng vai trò bảo vệ tài chính cho chủ xe trước các rủi ro như tai nạn, cháy nổ, thiên tai hoặc mất cắp. Khi cầm xe nhưng vẫn được phép sử dụng, việc duy trì bảo hiểm giúp đảm bảo quyền lợi nếu không may xảy ra sự cố.
